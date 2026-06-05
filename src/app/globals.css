@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-bordeaux: #6B1A2A;
+    --color-rose-poudre: #C4788A;
+    --color-beige-ivoire: #F7F0E8;
+    --color-rose-pale: #F5E6EA;
+    --color-or-doux: #B8860B;
+    --color-anthracite: #3D3D3D;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply font-lato text-anthracite bg-white;
+    font-feature-settings: 'liga' 1, 'kern' 1;
+  }
+
+  h1, h2 {
+    @apply font-playfair leading-tight;
+  }
+
+  h3, h4 {
+    @apply font-raleway;
+  }
+
+  ::selection {
+    background-color: #F5E6EA;
+    color: #6B1A2A;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+
+  .container-max {
+    @apply max-w-8xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-8 py-3 bg-bordeaux text-white font-raleway text-sm font-semibold uppercase tracking-widest transition-all duration-300 hover:bg-bordeaux-dark focus:outline-none focus:ring-2 focus:ring-bordeaux focus:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-8 py-3 border border-bordeaux text-bordeaux font-raleway text-sm font-semibold uppercase tracking-widest transition-all duration-300 hover:bg-bordeaux hover:text-white focus:outline-none focus:ring-2 focus:ring-bordeaux focus:ring-offset-2;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center px-6 py-2 text-anthracite font-raleway text-sm font-medium transition-all duration-200 hover:text-bordeaux underline-offset-4 hover:underline;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 border border-gray-200 bg-white font-lato text-sm text-anthracite placeholder:text-gray-400 focus:outline-none focus:border-bordeaux focus:ring-1 focus:ring-bordeaux transition-colors duration-200;
+  }
+
+  .select-field {
+    @apply w-full px-4 py-3 border border-gray-200 bg-white font-lato text-sm text-anthracite focus:outline-none focus:border-bordeaux focus:ring-1 focus:ring-bordeaux transition-colors duration-200 appearance-none cursor-pointer;
+  }
+
+  .product-image-placeholder {
+    @apply aspect-[3/4] w-full relative overflow-hidden;
+  }
+
+  .or-divider {
+    @apply flex items-center gap-4 my-6;
+  }
+
+  .or-divider::before,
+  .or-divider::after {
+    content: '';
+    @apply flex-1 h-px bg-gradient-to-r from-transparent via-or-doux/40 to-transparent;
+  }
+
+  .badge-dot {
+    @apply inline-block w-2 h-2 rounded-full;
+  }
+}
+
+@layer utilities {
+  .text-gradient-bordeaux {
+    @apply bg-gradient-to-r from-bordeaux to-rose-poudre bg-clip-text text-transparent;
+  }
+
+  .border-gradient-gold {
+    border-image: linear-gradient(135deg, #B8860B, transparent, #B8860B) 1;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .animate-delay-100 { animation-delay: 100ms; }
+  .animate-delay-200 { animation-delay: 200ms; }
+  .animate-delay-300 { animation-delay: 300ms; }
+  .animate-delay-400 { animation-delay: 400ms; }
+  .animate-delay-500 { animation-delay: 500ms; }
+}

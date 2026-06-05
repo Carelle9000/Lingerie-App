@@ -1,0 +1,9 @@
+{
+  "/page": "app/page.js",
+  "/produits/[slug]/page": "app/produits/[slug]/page.js",
+  "/collections/[category]/page": "app/collections/[category]/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/quiz-morphologie/page": "app/quiz-morphologie/page.js",
+  "/mon-compte/page": "app/mon-compte/page.js",
+  "/mon-compte/wishlist/page": "app/mon-compte/wishlist/page.js"
+}
